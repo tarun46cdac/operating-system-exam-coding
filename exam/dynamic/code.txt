@@ -1,0 +1,8 @@
+gcc -c main.c add.c sub.c 
+gcc -o lib_cal.so add.o sub.o -shared -fPIC
+gcc -o main main.o -L. lib_cal.so 
+export LD_LIBRARY_PATH=.:
+
+example
+export LD_LIBRARY_PATH=.:/home/tarun/Desktop/operating\ system/exam/dy
+namic

@@ -1,0 +1,3 @@
+gcc -c main.c add.c sub.c 
+ar rcs lib_cal.a add.o sub.o
+gcc -o main main.o -L. lib_cal.a
